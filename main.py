@@ -4,6 +4,7 @@ from tkinter import *
 window1=Tk()
 window1.title("Mile to KM converter")
 window1.config(padx=20, pady=20)
+# window1.geometry("200x200")
 
 mile_label=Label(text="Miles")
 mile_label.grid(row=0, column=2)
